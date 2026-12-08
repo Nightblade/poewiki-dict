@@ -2731,6 +2731,7 @@ Glennach
 glennach
 Glext
 glext
+GLFW
 Glimmersprite
 glimmersprite
 Glimmerwood
@@ -3911,6 +3912,8 @@ Leatherplate
 leatherplate
 Leatherscale
 leatherscale
+Leechable
+leechable
 Legionstride
 legionstride
 Legius

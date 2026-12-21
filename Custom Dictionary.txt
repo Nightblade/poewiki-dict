@@ -70,6 +70,8 @@ Aetherwind
 aetherwind
 Afarud
 afarud
+AffinityItemcritical
+AffinityItemspeed
 AfflictionNotableMasterofFear
 AfflictionNotableWhispersofDeath
 AfflictionNotableWishforDeath_
@@ -824,6 +826,8 @@ Bloodhunger
 bloodhunger
 Bloodmagic
 bloodmagic
+Bloodmarked
+bloodmarked
 Bloodmoon
 bloodmoon
 Bloodnotch
@@ -863,6 +867,8 @@ bloodthief
 Bloodthirst
 bloodthirst
 BloodUltimatium
+Bloodwell
+bloodwell
 Bloodwing
 bloodwing
 Blueflame
@@ -1051,6 +1057,8 @@ Bruteforce
 bruteforce
 Brylla
 brylla
+Brynden
+brynden
 Brynhand's
 brynhand's
 Brynhands
@@ -1459,6 +1467,8 @@ Craicic
 craicic
 Crastus
 crastus
+Crestshield
+crestshield
 Criticals
 criticals
 CriticalSrikeChanceUniqueSceptre7
@@ -4675,6 +4685,8 @@ Namharim
 namharim
 Nani
 nani
+Naoma
+naoma
 Napora
 napora
 Napuatzi
@@ -5017,6 +5029,8 @@ Ossecati
 ossecati
 Osseodon
 osseodon
+Osteomancy
+osteomancy
 Oswin
 oswin
 Otairo
@@ -5130,6 +5144,7 @@ Perandus
 perandus
 Perc
 perc
+PercentStrenth
 Percia
 percia
 Perenniality
@@ -5559,6 +5574,8 @@ Recoveroldcraftingbenchitem
 recoveroldcraftingbenchitem
 Recraft
 recraft
+Recrafted
+recrafted
 Recrafting
 recrafting
 Redbeak
@@ -6049,6 +6066,8 @@ Settimeout
 settimeout
 Sevet
 sevet
+Sevira
+sevira
 Sevira's
 sevira's
 SevirasHunger
@@ -6520,6 +6539,8 @@ Stabby
 stabby
 Stacatto
 stacatto
+Stack_infintely
+stack_infintely
 Staggershot
 staggershot
 Staghorn
@@ -7033,6 +7054,8 @@ Thunderskull
 thunderskull
 Thunderstep
 thunderstep
+Thundersteps
+thundersteps
 Thunderstrike
 thunderstrike
 Tibbs
@@ -7136,6 +7159,8 @@ Totemable
 totemable
 Touhou
 touhou
+Towershield
+towershield
 Toxicist
 toxicist
 Tradewith
@@ -7368,6 +7393,8 @@ Undercity
 undercity
 Underleveled
 underleveled
+Undescribed
+undescribed
 Unequip
 unequip
 Unequipping
@@ -7411,6 +7438,8 @@ Unlight
 unlight
 Unmen
 unmen
+Unmutatable
+unmutatable
 UNPARSEABLE
 Unrecovered
 unrecovered
@@ -8257,3 +8286,5 @@ _onhit_
 _onhit_
 _otherwordly_
 _otherwordly_
+_strint_
+_strint_

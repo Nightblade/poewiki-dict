@@ -585,6 +585,8 @@ Base_onlsaught_on_hit
 base_onlsaught_on_hit
 Batoor
 batoor
+Batstorm
+batstorm
 Battershout
 battershout
 Battlecharger
@@ -1249,6 +1251,8 @@ Chaosstorm
 chaosstorm
 Chaosweaver
 chaosweaver
+Characterpanelbackdrop
+characterpanelbackdrop
 Characterskilldisplaymods
 characterskilldisplaymods
 Charan
@@ -2703,6 +2707,7 @@ gemdesc
 GEMDESCRIPTION
 Gemfish
 gemfish
+GEMHALF
 GEMINFO
 Gemling
 gemling
@@ -3494,6 +3499,8 @@ Inya's
 inya's
 Iorphia
 iorphia
+Ipaatiki
+ipaatiki
 Ipairs
 ipairs
 Ipresolve
@@ -3843,6 +3850,8 @@ Konu
 konu
 Kopec
 kopec
+Kopis
+kopis
 Koralus
 koralus
 Korangi
@@ -4142,6 +4151,8 @@ Luacov
 luacov
 Luajit
 luajit
+Luaopen_socket_core
+luaopen_socket_core
 Luarocks
 luarocks
 Luasocket
@@ -6865,6 +6876,8 @@ Tangzx
 tangzx
 Tani
 tani
+Tankiness
+tankiness
 Tanky
 tanky
 Tantalo
